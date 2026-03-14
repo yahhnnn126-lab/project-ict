@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marianne Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+<div class="cursor" id="cursor"></div>
+
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#designs">Designs</a>
+    <a href="#contact">Contact</a>
+    <button onclick="toggleMusic()">Music</button>
+    <button onclick="toggleDark()">Dark Mode</button>
+</nav>
+
+
+<!-- HOME -->
+<section id="home">
+    <h1 class="hero">Welcome to My Website</h1>
+    <p class="hero-sub">Interactive Portfolio by Marianne</p>
+    <p>Scroll down to explore my projects, designs, and more.</p>
+</section>
+
+<!-- Character -->
+<img src="mettaton.png" id="character" alt="mettaton">
+
+<audio id="mettatonsound">
+  <source src="mus_ohyes.ogg" type="audio/mpeg">
+</audio>
+
+<!-- ABOUT -->
+<section id="about">
+    <img src="mar1.jpg" class="profile">
+    <h2>About Me</h2>
+    <p>I enjoy video games, musicals, sports, and creative design.</p>
+    <p>I am 14 years old</p>
+    <p>I am currently studying at RTPM-DSHS</p>
+    <p>Born and raised in the municipality of Amlan</p>
+    <p>I'm Gay</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+        <div class="project" onclick="openProject('School Broadcast','A school news reporting project.')">
+            <img src="tv broad.png">
+            <h3>School News</h3>
+        </div>
+        <div class="project" onclick="openProject('Website Creation','Made this interacive website for my final project in the 4th quarter.')">
+            <img src="website.png">
+            <h3>Portfolio</h3>
+        </div>
+        <div class="project" onclick="openProject('School Promotional Video','Created a school promotional video as a group in the 1st quarter.')">
+            <img src="school.jpg">
+            <h3>School Promotion</h3>
+        </div>
+    </div>
+</section>
+
+<!-- DESIGNS -->
+<section id="designs">
+    <h2>My Designs</h2>
+    <div class="gallery">
+        <img src="design1.png" onclick="viewImage(this)">
+        <img src="design 2.png" onclick="viewImage(this)">
+        <img src="design 3.png" onclick="viewImage(this)">
+        <img src="design 4.jpg" onclick="viewImage(this)">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>You can find me at:</p>
+<p>Fb: Marianne Christine</p>
+<p>Tiktok: @aiyaaatoo</p>
+<p>Insta: @theoriginalpepintheshort</p>
+<p>Discord: @akhmedsukarno_25132</p>
+    <button onclick="hello()">Say Watsup!</button>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2 id="projectTitle"></h2>
+        <p id="projectDesc"></p>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<audio id="music" loop>
+    <source src="mettaton ex.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
